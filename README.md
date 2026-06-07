@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm SOHANUR RAHMAN SOHAN</h1>
-<h3 align="center">Learning C++, Java, Python & C# and Exploring Web & Software Development</h3>
+<h3 align="center">Learning C++, Java, Python & C# and Exploring Web & Software Development || Beginner in CP & Development</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sohan612&label=Profile%20views&color=0e75b6&style=flat" alt="sohan612" /> </p>
 
-- 🌱 I’m currently learning **Software Engineering**
+- 🌱 I’m currently learning **Software Engineering , Beginner in CP & Development**
 
 - 💬 Ask me about **C++, Java , C#**
 
@@ -11,6 +11,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://codeforces.com/profile/sohan001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="sohan001" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/sohan001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sohan001" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
